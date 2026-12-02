@@ -8,6 +8,22 @@ The two sides feed each other. Running real schedules showed me where determinis
 
 # ✨ Highlights at a Glance
 
+# 🌍 Orbis — Local-First Personal Atlas & 3D Geospatial Studio
+
+**A zero-API-key, local-first 3D map workspace that turns personal travel history and geospatial datasets into a private spatial vault—without cloud lock-in or commercial map SDKs**
+
+Commercial map apps are built as public business directories and live-traffic routers, not personal memory vaults. Orbis takes the opposite stance: your places, multi-visit timelines, field notes, and spatial datasets stay 100% on your own machine or device, while still delivering 3D globe visualisation, street-network trip tools, and client-side geospatial analytics at zero ongoing cost.
+
+- **One codebase, three security-bounded targets**: Compiles into a full `studio` workspace (Web & native macOS via Tauri v2 with local filesystem + DuckDB-WASM), a lightweight installable mobile `pwa` (IndexedDB, ~4 MiB, `0 .wasm` binaries), and a hard-locked read-only `viewer` static site where every mutating call throws `ReadOnlyModeError` at the Facade and private notes/workspaces are stripped before export.
+- **Personal spatial memory, plus practical outing tools**: Supports multi-visit chronological logs, structured companion tags with reverse lookup, Google Takeout / GPX / KML / EXIF photo offline import, and real street-network routing (OSRM walking/cycling/driving distance & ETA, searchable A→B ruler, saved-list proximity radar, and day-trip route optimisation)—explicitly scoped to static OSM road geometry without pretending to replace live traffic navigation.
+- **Zero API keys, zero telemetry, zero billing accounts**: Built strictly on open/free public sources (OpenFreeMap/OSM, Esri Imagery & Wayback 2014–Latest, Open-Meteo, OSRM, Overpass, USGS, OpenSky) with SSRF domain allowlists enforced in both TypeScript and Rust, coordinate rounding for weather privacy, and rate-limit backoff.
+- **Architecture & compliance guardrails baked into CI**: 176 automated `vitest` tests across 28 suites enforce a strict three-layer Facade + OOP dependency boundary (`React 19 View → WorldMapFacade → Coordinators → Isolated Tools/Adapters`), static zero-cost/privacy compliance scans, and static bundle audits.
+- **Stack**: React 19 · TypeScript · MapLibre GL · deck.gl · DuckDB-WASM · Tauri v2 (Rust) · IndexedDB PWA. Ships with a blank personal atlas alongside a 24-hub US hyperscale data-center spatial analytics sample (power capacity in MW, operators, 3D hexagons, and DuckDB-WASM cross-filtering).
+
+*Built for data ownership, privacy, and architectural rigour—Apache 2.0 licensed, zero servers required.*
+
+**Links**: [🌐 Live App](https://orbis-map-sdb.pages.dev) | [🗂️ Repository](https://github.com/Eric-Chung-0511/Orbis) 
+
 ## 🎲 Converge — Schedule Risk Analysis Engine
 **A Monte Carlo schedule-risk engine that quantifies whether a deadline is actually achievable, and proves its own math is correct**
 
