@@ -37,7 +37,7 @@ Deterministic CPM produces a single finish date and a false sense of certainty. 
 
 *Newest project, built for rigour rather than traffic.*
 
-**Links**: [🌐 Live App](https://converge-xkh2roqwifhymkat9qnnwi.streamlit.app/) | [🗂️ Repository](https://github.com/Eric-Chung-0511/Converge)
+**Links**: [🌐 Live App](orbis.orbis-atlas.workers.dev) | [🗂️ Repository](https://github.com/Eric-Chung-0511/Converge)
 
 ## 🐾 PawMatchAI
 **A hybrid model for dog breed classification and recommendation**
